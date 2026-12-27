@@ -1,7 +1,6 @@
 class Loadout < Formula
   desc "CLI tool for managing and composing configuration fragments across projects"
   homepage "https://github.com/noheltcj/loadout"
-  version "0.8.0"
   license "MIT"
 
   on_macos do
